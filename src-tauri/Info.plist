@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>NSMicrophoneUsageDescription</key>
+  <string>TradePilot Pro uses your microphone for voice-to-text input in the AI Coach and Smart Trade Logger.</string>
+  <key>NSSpeechRecognitionUsageDescription</key>
+  <string>TradePilot Pro uses speech recognition to transcribe your voice into text inside the AI Coach chat box.</string>
+</dict>
+</plist>

@@ -1,0 +1,23 @@
+{
+  "name": "tradepilot-pro",
+  "version": "1.0.17",
+  "private": true,
+  "description": "TradePilot Pro \u2014 Stock Trader Journal, Risk & Brokerage Toolkit (GitHub Pages Demo + Tauri v2 Desktop & Mobile)",
+  "scripts": {
+    "build": "echo 'Static dist/index.html is ready'",
+    "tauri": "tauri",
+    "dev:web": "npx --yes serve dist -l 8080",
+    "dev:desktop": "tauri dev",
+    "build:desktop": "tauri build",
+    "init:android": "tauri android init",
+    "dev:android": "tauri android dev",
+    "build:android": "tauri android build --apk --debug",
+    "init:ios": "tauri ios init",
+    "dev:ios": "tauri ios dev",
+    "clean": "node -e \"const fs=require('fs');['src-tauri/target','src-tauri/gen/android/app/build','src-tauri/gen/android/.gradle','src-tauri/gen/ios/build'].forEach(p=>fs.rmSync(p,{recursive:true,force:true}));console.log('Cleaned build/debug artifacts!')\"",
+    "clean:all": "npm run clean && node -e \"require('fs').rmSync('node_modules',{recursive:true,force:true});console.log('Removed node_modules!')\""
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.1.0"
+  }
+}
